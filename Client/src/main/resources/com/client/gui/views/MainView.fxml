@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.MainController"
+            prefWidth="900" prefHeight="600"
+            stylesheets="@../styles/main.css">
+
+    <!-- Верхняя панель -->
+    <top>
+        <HBox spacing="10" styleClass="header">
+<!--            <Label text="Главное окно" styleClass="header-title"/>-->
+            <Label fx:id="lblTitle" text="Главное окно" styleClass="header-title"/>
+
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Button text="Выход" onAction="#logout" styleClass="logout-btn"/>
+        </HBox>
+
+    </top>
+
+    <!-- Левое меню -->
+    <left>
+        <VBox spacing="10" styleClass="sidebar">
+            <Button fx:id="btnClients" text="Клиенты" onAction="#openClients" styleClass="menu-btn"/>
+            <Button fx:id="btnCars" text="Автомобили" onAction="#openCars" styleClass="menu-btn"/>
+            <Button fx:id="btnContracts" text="Договоры" onAction="#openContracts" styleClass="menu-btn"/>
+            <Button fx:id="btnUsers" text="Пользователи" onAction="#openUsers" styleClass="menu-btn"/>
+        </VBox>
+    </left>
+
+    <!-- Центральная область -->
+    <center>
+        <VBox alignment="CENTER" spacing="15">
+            <Label text="Добро пожаловать!" styleClass="main-title"/>
+            <Label text="Выберите раздел слева" styleClass="main-subtitle"/>
+        </VBox>
+    </center>
+
+</BorderPane>

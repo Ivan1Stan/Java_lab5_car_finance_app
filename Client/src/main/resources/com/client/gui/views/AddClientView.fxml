@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.client.controllers.AddClientController"
+      spacing="10" style="-fx-padding: 15;">
+
+    <Label text="Добавить клиента" style="-fx-font-size: 18px;"/>
+
+    <HBox spacing="10">
+        <Label text="Имя:"/>
+        <TextField fx:id="txtName" promptText="Введите имя"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Телефон:"/>
+        <TextField fx:id="txtPhone" promptText="Введите телефон"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Email:"/>
+        <TextField fx:id="txtEmail" promptText="Введите email"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Сохранить" onAction="#saveClient"/>
+        <Button text="Отмена" onAction="#cancel"/>
+    </HBox>
+
+</VBox>
+

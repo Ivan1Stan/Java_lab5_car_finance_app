@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.LoginController"
+            prefWidth="450" prefHeight="350"
+            stylesheets="@../styles/login.css">
+
+    <!-- Заголовок системы -->
+    <top>
+        <VBox alignment="CENTER" spacing="5" styleClass="header">
+            <Label text="Система управления автолизингом" styleClass="system-title"/>
+            <Label text="Авторизация" styleClass="auth-title"/>
+        </VBox>
+    </top>
+
+    <!-- Центральная форма -->
+    <center>
+        <VBox alignment="CENTER" spacing="12" styleClass="form-box">
+
+            <Label fx:id="lblError" textFill="red" visible="false"/>
+
+            <TextField fx:id="txtUsername" promptText="Логин" styleClass="input-field"/>
+            <PasswordField fx:id="txtPassword" promptText="Пароль" styleClass="input-field"/>
+
+            <Button text="Войти" onAction="#login" styleClass="login-btn"/>
+
+            <!-- Кнопка-заглушка -->
+            <Button text="Зарегистрироваться" onAction="#register" styleClass="register-btn"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

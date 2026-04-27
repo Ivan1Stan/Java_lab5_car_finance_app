@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.ClientsController">
+
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Список клиентов" style="-fx-font-size: 18px;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tableClients">
+            <columns>
+                <TableColumn fx:id="colId" text="ID"/>
+                <TableColumn fx:id="colName" text="Имя"/>
+                <TableColumn fx:id="colPhone" text="Телефон"/>
+                <TableColumn fx:id="colEmail" text="Email"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Button fx:id="btnAdd" text="Добавить" onAction="#addClient"/>
+            <Button fx:id="btnEdit" text="Редактировать" onAction="#editClient"/>
+            <Button fx:id="btnDelete" text="Удалить" onAction="#deleteClient"/>
+            <Button fx:id="btnRefresh" text="Обновить"/>
+        </HBox>
+
+
+    </bottom>
+
+</BorderPane>

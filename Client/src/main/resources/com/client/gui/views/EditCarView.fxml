@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.client.controllers.EditCarController"
+      spacing="10" style="-fx-padding: 15;">
+
+    <Label text="Редактировать автомобиль" style="-fx-font-size: 18px;"/>
+
+    <HBox spacing="10">
+        <Label text="Марка:"/>
+        <TextField fx:id="txtBrand"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Модель:"/>
+        <TextField fx:id="txtModel"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Год:"/>
+        <TextField fx:id="txtYear"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button fx:id="btnSave" text="Сохранить"/>
+        <Button fx:id="btnCancel" text="Отмена"/>
+    </HBox>
+
+</VBox>
+

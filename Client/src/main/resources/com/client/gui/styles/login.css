@@ -1,0 +1,54 @@
+/* Заголовок */
+.header {
+    -fx-padding: 20 0 10 0;
+}
+
+.system-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+.auth-title {
+    -fx-font-size: 16px;
+    -fx-text-fill: #666;
+}
+
+/* Форма */
+.form-box {
+    -fx-padding: 20;
+}
+
+.input-field {
+    -fx-pref-width: 250;
+    -fx-padding: 8;
+    -fx-background-radius: 4;
+    -fx-border-color: #d0d0d0;
+    -fx-border-radius: 4;
+}
+
+.input-field:focused {
+    -fx-border-color: #4a90e2;
+}
+
+/* Кнопки */
+.login-btn {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+    -fx-padding: 8 20;
+    -fx-background-radius: 4;
+}
+
+.login-btn:hover {
+    -fx-background-color: #3b7ac2;
+}
+
+.register-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4a90e2;
+    -fx-underline: true;
+}
+
+.register-btn:hover {
+    -fx-text-fill: #2f6bb2;
+}

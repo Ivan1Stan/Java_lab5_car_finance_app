@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.UsersController">
+
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Пользователи" style="-fx-font-size: 18px;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tableUsers">
+            <columns>
+                <TableColumn fx:id="colId" text="ID"/>
+                <TableColumn fx:id="colUsername" text="Логин"/>
+                <TableColumn fx:id="colRole" text="Роль"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Button fx:id="btnAdd" text="Добавить" onAction="#addUser"/>
+            <Button fx:id="btnEdit" text="Изменить роль" onAction="#editUser"/>
+            <Button fx:id="btnDelete" text="Удалить" onAction="#deleteUser"/>
+            <Button fx:id="btnRefresh" text="Обновить" onAction="#refreshUsers"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.ContractsController">
+
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Договоры" style="-fx-font-size: 18px;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tableContracts">
+            <columns>
+                <TableColumn fx:id="colId" text="ID"/>
+                <TableColumn fx:id="colClientId" text="ID Клиента"/>
+                <TableColumn fx:id="colCarId" text="ID Авто"/>
+                <TableColumn fx:id="colStart" text="Начало"/>
+                <TableColumn fx:id="colEnd" text="Конец"/>
+                <TableColumn fx:id="colPrice" text="Цена"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Button fx:id="btnAdd" text="Добавить" onAction="#addContract"/>
+            <Button fx:id="btnEdit" text="Редактировать" onAction="#editContract"/>
+            <Button fx:id="btnDelete" text="Удалить" onAction="#deleteContract"/>
+            <Button fx:id="btnRefresh" text="Обновить"/>
+        </HBox>
+    </bottom>
+
+
+</BorderPane>

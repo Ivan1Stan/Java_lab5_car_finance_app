@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.client.controllers.EditUserController"
+      spacing="10" style="-fx-padding: 15;">
+
+    <Label text="Редактировать пользователя" style="-fx-font-size: 18px;"/>
+
+    <HBox spacing="10">
+        <Label text="Логин:"/>
+        <TextField fx:id="txtLogin" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Новый пароль:"/>
+        <PasswordField fx:id="txtPassword" promptText="Оставьте пустым, чтобы не менять"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Роль:"/>
+        <ComboBox fx:id="cbRole" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button fx:id="btnSave" text="Сохранить"/>
+        <Button fx:id="btnCancel" text="Отмена"/>
+    </HBox>
+
+</VBox>

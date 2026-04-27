@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.DatePicker?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.client.controllers.AddContractController"
+      spacing="10" style="-fx-padding: 15;">
+
+    <Label text="Создать договор" style="-fx-font-size: 18px;"/>
+
+    <HBox spacing="10">
+        <Label text="Клиент:"/>
+        <ComboBox fx:id="cbClient" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Автомобиль:"/>
+        <ComboBox fx:id="cbCar" prefWidth="200"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Дата начала:"/>
+        <DatePicker fx:id="dpStart"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Дата окончания:"/>
+        <DatePicker fx:id="dpEnd"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Label text="Цена:"/>
+        <TextField fx:id="txtPrice" promptText="Введите цену"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button fx:id="btnSave" text="Создать"/>
+        <Button fx:id="btnCancel" text="Отмена"/>
+    </HBox>
+
+</VBox>

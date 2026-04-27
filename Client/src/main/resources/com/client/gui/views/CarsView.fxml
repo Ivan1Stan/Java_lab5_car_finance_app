@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.CarsController">
+
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Автомобили" style="-fx-font-size: 18px;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tableCars">
+            <columns>
+                <TableColumn fx:id="colId" text="ID"/>
+                <TableColumn fx:id="colBrand" text="Марка"/>
+                <TableColumn fx:id="colModel" text="Модель"/>
+                <TableColumn fx:id="colYear" text="Год"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Button fx:id="btnAdd" text="Добавить" onAction="#addCar"/>
+            <Button fx:id="btnEdit" text="Редактировать" onAction="#editCar"/>
+            <Button fx:id="btnDelete" text="Удалить" onAction="#deleteCar"/>
+            <Button fx:id="btnRefresh" text="Обновить"/>
+
+        </HBox>
+    </bottom>
+
+</BorderPane>

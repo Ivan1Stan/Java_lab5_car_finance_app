@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.client.controllers.RegistrationController"
+            prefWidth="450" prefHeight="450"
+            stylesheets="@../styles/login.css">
+
+    <!-- Заголовок -->
+    <top>
+        <VBox alignment="CENTER" spacing="5" styleClass="header">
+            <Label text="Система управления лизингом" styleClass="system-title"/>
+            <Label text="Регистрация" styleClass="auth-title"/>
+        </VBox>
+    </top>
+
+    <!-- Форма регистрации -->
+    <center>
+        <VBox alignment="CENTER" spacing="12" styleClass="form-box">
+
+            <Label fx:id="lblError" textFill="red" visible="false"/>
+
+            <TextField fx:id="txtUsername" promptText="Логин" styleClass="input-field"/>
+            <PasswordField fx:id="txtPassword" promptText="Пароль" styleClass="input-field"/>
+            <PasswordField fx:id="txtPasswordRepeat" promptText="Повторите пароль" styleClass="input-field"/>
+            <TextField fx:id="txtEmail" promptText="Email" styleClass="input-field"/>
+            <TextField fx:id="txtPhone" promptText="Телефон" styleClass="input-field"/>
+
+            <Button text="Создать аккаунт" onAction="#register" styleClass="login-btn"/>
+            <Button text="Назад" onAction="#back" styleClass="register-btn"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>
+

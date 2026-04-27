@@ -1,0 +1,42 @@
+package com.server.enums;
+
+public enum Operation {
+
+    // CLIENTS
+    CREATE_CLIENT,
+    READ_CLIENT,
+    UPDATE_CLIENT,
+    DELETE_CLIENT,
+    GET_ALL_CLIENTS,
+
+    // CARS
+    CREATE_CAR,
+    READ_CAR,
+    UPDATE_CAR,
+    DELETE_CAR,
+    GET_ALL_CARS,
+
+    // CONTRACTS
+    CREATE_CONTRACT,
+    READ_CONTRACT,
+    UPDATE_CONTRACT,
+    DELETE_CONTRACT,
+    GET_ALL_CONTRACTS,
+
+    // USERS
+    CREATE_USER,
+    READ_USER,
+    UPDATE_USER,
+    DELETE_USER,
+    GET_ALL_USERS,
+
+    // AUTH
+    LOGIN,
+
+    GET_USER_BY_ID,
+
+    REGISTER,
+
+    // SYSTEM
+    DISCONNECT
+}
